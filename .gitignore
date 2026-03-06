@@ -1,0 +1,7 @@
+# Her şeyi yoksay
+*
+
+# Sadece bunları dahil et
+!.gitignore
+!README.md
+!auto_dl.py
